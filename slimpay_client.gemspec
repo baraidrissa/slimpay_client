@@ -40,7 +40,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency "rspec", "~> 3.13"
   spec.add_development_dependency "rubocop", "~> 1.92"
   spec.add_development_dependency "vcr", "~> 6.4"
-  spec.add_development_dependency "webmock", "~> 3.36"
+  spec.add_development_dependency "webmock", "~> 4.0"
 
   # For more information and examples about making a new gem, check out our
   # guide at: https://bundler.io/guides/creating_gem.html
